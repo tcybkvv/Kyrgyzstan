@@ -1,0 +1,854 @@
+@import "vars"
+
+//MENU
+
+.menu
+    position: fixed
+    width: 100vw
+    padding-top: 10px
+    padding-bottom: 10px
+    border: 2px solid rgba(0, 0, 0, 0.04)
+    background-color: transparent
+    transition: background-color 0.3s ease
+    z-index: 9
+
+    &__inner
+        display: flex
+        justify-content: space-between
+        align-items: center
+        position: relative
+
+        ul
+            display: flex
+            align-items: center
+            gap: 24px
+
+            li
+                transition: 400ms
+
+            li:hover
+                background-color: $red
+                padding: 10px
+                border-radius: 14px
+
+    .title__first
+        color: $white
+
+    &__icon
+        width: 200px
+
+        img
+            width: 200px
+
+    button img
+        width: 25px
+
+//MAIN
+
+.main
+    height: 100vh
+
+    .container
+        position: relative
+        width: 100%
+        height: 100%
+        overflow: hidden
+        display: flex
+        flex-direction: column
+        justify-content: center
+
+    .main__inner
+        width: 1400px
+        margin: 0 auto
+        position: relative
+        z-index: 2
+        color: white
+
+        p
+            font-size: 28px
+            font-weight: 700
+            margin-bottom: 20px
+
+        button a
+            color: $white
+
+    .slides
+        list-style: none
+        padding: 0
+        margin: 0
+        position: absolute
+        top: 0
+        left: 0
+        width: 100%
+        height: 100%
+        display: flex
+
+        li
+            min-width: 100%
+            height: 100%
+            transition: opacity 1s ease-in-out
+            position: absolute
+            top: 0
+            left: 0
+            opacity: 0
+
+            &:nth-child(1)
+                opacity: 1
+
+            span
+                display: block
+                width: 100vw
+                height: 100vh
+                background-size: cover
+                background-position: center
+
+@keyframes fade
+    0%
+        opacity: 1
+
+    8%
+        opacity: 1
+
+    17%
+        opacity: 1
+
+    25%
+        opacity: 0
+
+    100%
+        opacity: 0
+
+//HISTORY
+
+.history
+    padding-top: 100px
+    padding-bottom: 100px
+
+    &__inner
+        display: flex
+        align-items: center
+        position: relative
+        margin-top: 50px
+
+    &__navigator
+        width: 650px
+        border-radius: 14px
+        margin-left: 140px
+        background-color: #1A1A1A
+
+        &__text
+            width: 533px
+            padding: 54px 64px
+            display: flex
+            flex-direction: column
+            gap: 36px
+
+        &__title
+            width: fit-content
+            font-size: 27px
+            font-weight: 700
+            color: $gray
+            transition: 400ms
+
+            &:hover
+                cursor: pointer
+                color: $white
+
+            &__active
+                color: $white
+
+    &__image
+        position: absolute
+        width: 770px
+        height: 430px
+        border-radius: 14px
+        right: 140px
+
+    &__image__text
+        position: absolute
+        bottom: 20px
+        left: 35px
+        width: 700px
+        background-color: rgba(0, 0, 0, 0.72)
+        padding: 15px
+        border-radius: 14px
+
+    #IX, #XIII, #XIX, #XX, #ninetyfirsts, #revolutions
+        background-repeat: no-repeat
+        background-position: center
+        background-size: 100%
+
+    #IX
+        background-image: url("../images/image-ix.jpg")
+
+    #XIII
+        background-image: url("../images/image-xiii.jpg")
+
+    #XIX
+        background-image: url("../images/image-xix.jpg")
+
+    #XX
+        background-image: url("../images/image-1920-1991.jpg")
+
+    #ninetyfirsts
+        background-image: url("../images/image-1991.jpg")
+
+    #revolutions
+        background-image: url("../images/image-revolutions.jpg")
+
+
+//FESTIVAL
+
+.festivals
+    padding-top: 100px
+    padding-bottom: 100px
+    background-color: $black300
+
+    &__items
+        display: flex
+        flex-wrap: wrap
+        gap: 20px
+        text-align: center
+        margin-top: 50px
+
+    &__item
+        width: 453px
+        border-radius: 12px
+        padding: 24px
+        background-color: $black
+        position: relative
+    // добавлено
+
+    &__image
+        height: 250px
+        border-radius: 12px
+        background-size: cover
+        // изменено
+        background-position: center
+    // изменено
+
+    #constitution, #win, #independence, #nooruz, #kurman, #orozo
+        background-repeat: no-repeat
+        background-position: center
+        // изменено
+        background-size: cover
+    // изменено
+
+    #constitution
+        background-image: url("../images/image-constitution.jpg")
+
+    #win
+        background-image: url("../images/image-win.jpg")
+
+    #independence
+        background-image: url("../images/image-independence.jpg")
+
+    #nooruz
+        background-image: url("../images/image-nooruz.jpg")
+
+    #kurman
+        background-image: url("../images/image-kurman.jpg")
+
+    #orozo
+        background-image: url("../images/image-orozo.jpg")
+
+    .header__third
+        padding-bottom: 16px
+        padding-top: 16px
+
+
+//CUISINE
+
+.cuisine
+    padding-top: 100px
+    padding-bottom: 100px
+
+    &-slider
+        margin-top: 50px
+        display: flex
+        align-items: center
+        justify-content: center
+        width: 100%
+        overflow: hidden
+        position: relative
+
+    &-hidden-text
+        width: 410px
+        opacity: 0
+        position: absolute
+        bottom: 4.7px
+        text-align: center
+        border-radius: 0 0 14px 14px
+        background-color: rgba(0, 0, 0, 0.76)
+        padding: 10px
+        transition: opacity 0.4s ease
+
+    .slider-wrapper
+        width: 90%
+        overflow: hidden
+        display: flex
+
+    .slider
+        display: flex
+        justify-content: space-between
+        transition: transform 0.4s ease-in-out
+
+        #beshbarmak, #borsok, #kymyz, #symolok, #kurut, #kurdak
+            background-repeat: no-repeat
+            background-position: center
+            background-size: 130%
+
+        #beshbarmak
+            background-image: url("../images/image-beshbarmak.jpg")
+
+        #borsok
+            background-image: url("../images/image-borsok.jpg")
+
+        #kymyz
+            background-image: url("../images/image-kumys.jpg")
+
+        #symolok
+            background-image: url("../images/image-sumalyak.jpg")
+
+        #kurut
+            background-image: url("../images/image-kurut.jpg")
+
+        #kurdak
+            background-image: url("../images/image-kuurdak.jpg")
+
+    .slide
+        margin: 5px
+        width: 410px
+        height: 290px
+        border-radius: 14px
+
+
+    .slide:hover .cuisine-hidden-text
+        opacity: 1
+
+    button.prev
+        position: absolute
+        left: 50px
+        z-index: 2
+
+
+    button.next
+        position: absolute
+        right: 50px
+        z-index: 2
+
+
+//CLOTHING
+
+.clothing
+    padding-top: 100px
+    padding-bottom: 100px
+    background-color: $black300
+
+    &__items
+        display: flex
+        flex-wrap: wrap
+        gap: 20px
+        text-align: center
+        margin-top: 50px
+
+    &__item
+        width: 690px
+        height: fit-content
+        border-radius: 14px
+        padding: 24px
+        background-color: $black
+        position: relative
+
+    &__image
+        height: 450px
+        border-radius: 15px
+        position: relative
+        background-size: cover
+        // изменено
+        background-position: center
+    // изменено
+
+    &__hidden
+        width: 643px
+        opacity: 0
+        position: absolute
+        bottom: 0
+        text-align: center
+        border-radius: 0 0 14px 14px
+        background-color: rgba(0, 0, 0, 0.76)
+        padding: 10px
+        transition: opacity 0.4s ease
+
+    &__image:hover .clothing__hidden
+        cursor: pointer
+        opacity: 1
+
+    #kalpak, #tebetey, #elechek, #chapan, #koinok, #ukrasheniya
+        background-repeat: no-repeat
+        background-position: center
+        // изменено
+        background-size: cover
+    // изменено
+
+    #kalpak
+        background-image: url("../images/image-kalpak.jpg")
+
+    #tebetey
+        background-image: url("../images/image-tebetei.jpg")
+
+    #elechek
+        background-image: url("../images/image-elechek.jpg")
+
+    #chapan
+        background-image: url("../images/image-chapan.jpg")
+
+    #koinok
+        background-image: url("../images/image-koinok.jpg")
+
+    #ukrasheniya
+        background-image: url("../images/image-ukrasheniya.jpg")
+
+
+//MUSIC
+
+.music
+    padding-top: 100px
+    padding-bottom: 100px
+
+    h2
+        margin-bottom: 50px
+
+    &__inner
+        width: 1020px
+        background-color: $black300
+        padding: 30px
+        display: flex
+        align-items: center
+        justify-content: center
+        flex-direction: column
+        gap: 20px
+        border-radius: 14px
+        margin: 0 auto
+
+    &__image
+        width: 970px
+        height: 500px
+        background-image: url("../images/image-inst.jpg")
+        background-repeat: no-repeat
+        background-position: center
+        background-size: cover
+        border-radius: 14px
+
+    .title__first
+        margin-bottom: 10px
+
+
+//ARCHITECTURE
+
+.architecture
+    position: relative
+    padding-top: 100px
+    padding-bottom: 100px
+    overflow: hidden
+
+    &__background
+        position: absolute
+        top: 0
+        left: 0
+        width: 100%
+        height: 100%
+        background-repeat: no-repeat
+        background-position: center
+        background-size: cover
+        filter: brightness(0.7) blur(5px)
+        z-index: -1
+
+    h2
+        margin-bottom: 50px
+        position: relative
+
+    .slider-container
+        width: 1020px
+        height: 660px
+        background-color: $black300
+        padding: 30px
+        position: relative
+        border-radius: 14px
+        margin: 0 auto
+        display: flex
+        flex-direction: column
+        align-items: center
+        justify-content: center
+
+    .architecture_slider
+        display: none
+        opacity: 0
+
+    .architecture_slider.active
+        display: block
+        opacity: 1
+
+    .architecture_slider_block
+        display: flex
+        flex-direction: column
+        gap: 10px
+
+    .architecture_image
+        width: 960px
+        height: 500px
+        border-radius: 14px
+
+    #tiyan, #issyk-kol, #sulaiman-too, #ala-archa, #arslanbob, #jeti-oguz, #tash-rabat, #burana, #manas, #saimaly-tash
+        background-repeat: no-repeat
+        background-position: center
+        background-size: cover
+
+    #tiyan
+        background-image: url("../images/image-tiyan-shiyan.jpg")
+
+    #issyk-kol
+        background-image: url("../images/image-issyk-kol.jpg")
+
+    #sulaiman-too
+        background-image: url("../images/image-sulaiman-too.jpg")
+
+    #ala-archa
+        background-image: url("../images/image-ala-archa.jpg")
+
+    #arslanbob
+        background-image: url("../images/image-arslanbob.jpg")
+
+    #jeti-oguz
+        background-image: url("../images/image-jeti-oguz.jpg")
+
+    #tash-rabat
+        background-image: url("../images/image-tash-rabat.jpg")
+
+    #burana
+        background-image: url("../images/image-burana.jpg")
+
+    #manas
+        background-image: url("../images/image-manas.jpg")
+
+    #saimaly-tash
+        background-image: url("../images/image-saimaly-tash.jpg")
+
+    .prev-button, .next-button
+        position: absolute
+        top: 50%
+
+    .prev-button
+        left: -25px
+
+    .next-button
+        right: -25px
+
+
+//TRADITIONS
+
+.traditions
+    padding-top: 100px
+    padding-bottom: 100px
+
+    &__items
+        display: flex
+        flex-wrap: wrap
+        justify-content: center
+        gap: 30px
+        text-align: center
+        margin-top: 50px
+
+    &__item
+        width: 1200px
+        border-radius: 12px
+        padding: 24px
+        background-color: $black300
+        position: relative
+
+    &__image
+        height: 500px
+        border-radius: 12px
+        background-size: cover
+        background-position: center
+
+    #born, #marriage, #etiquette, #fall
+        background-size: cover
+        background-position: center
+        background-repeat: no-repeat
+
+    #born
+        background-image: url("../images/image-born-baby.jpg")
+
+    #marriage
+        background-image: url("../images/image-marriage.jpg")
+
+    #etiquette
+        background-image: url("../images/image-etiquette.jpg")
+
+    #fall
+        background-image: url("../images/image-fall.jpg")
+
+//FOOTER
+
+.footer
+    background: #171717
+    padding-top: 50px
+    padding-bottom: 50px
+
+    &__items
+        display: flex
+        justify-content: space-around
+        align-items: center
+        gap: 150px
+
+    &__about__me
+        width: 375px
+        display: flex
+        flex-direction: column
+        gap: 14px
+
+    &__socialmedia
+        display: flex
+        gap: 15px
+
+        img
+            width: 25px
+
+        img:hover
+            cursor: pointer
+
+    &__icon
+        width: 170px
+        margin-bottom: -10px
+        margin-left: -3px
+
+    &__me__title,
+    &__me__text
+        color: #FFF
+
+    &__about
+        display: flex
+        gap: 20px
+
+        &__item
+            width: 190px
+            display: flex
+            gap: 20px
+            flex-direction: column
+
+            ul
+                display: flex
+                flex-direction: column
+                gap: 19px
+
+            a
+                color: $gray
+                transition: 400ms
+
+            a:hover
+                color: $white
+
+        &__title
+            color: #FFF
+            font-size: 17px
+            font-weight: 700
+            text-transform: uppercase
+
+
+//MODAL
+
+.modal
+    position: fixed
+    z-index: 99
+    top: 0
+    left: 0
+    width: 100%
+    height: 100%
+    backdrop-filter: blur(10px)
+    background: rgba(0, 0, 0, 0.3)
+    display: none
+    justify-content: center
+    align-items: center
+
+    &__content
+        width: 950px
+        height: 680px
+        background-color: $black300
+        border-radius: 14px
+        position: relative
+        display: flex
+        align-items: center
+        justify-content: center
+        flex-direction: column
+
+    &__inner
+        display: flex
+        align-items: center
+        justify-content: center
+        flex-direction: column
+        gap: 10px
+
+        video
+            border-radius: 14px
+            width: 900px
+
+    &__text
+        width: 900px
+        margin: 0 auto
+
+    &_close
+        position: absolute
+        top: -7px
+        right: 10px
+        font-size: 30px
+        width: 15px
+        cursor: pointer
+
+
+//MUSIC BUTTON
+
+.fixed-btn
+    position: fixed
+    bottom: 40px
+    right: 50px
+    width: 70px
+    height: 70px
+    background: linear-gradient(90deg, rgb(232, 67, 67) 0%, rgb(217, 28, 28) 100%)
+    color: white
+    border: none
+    cursor: pointer
+    display: flex
+    justify-content: center
+    align-items: center
+    border-radius: 100px
+    box-shadow: 0 0 20px rgba(218, 31, 31, 0.64)
+    transition: all 0.3s ease-in-out 0s
+    outline: none
+    padding: 10px
+    z-index: 9
+
+
+    &::before
+        content: ''
+        border-radius: 1000px
+        min-width: calc(70px + 10px)
+        min-height: calc(70px + 10px)
+        border: 4px solid #ff0000
+        box-shadow: 0 0 60px rgba(255, 0, 0, 0.64)
+        position: fixed
+        top: 50%
+        left: 50%
+        transform: translate(-50%, -50%)
+        opacity: 0
+        transition: all .3s ease-in-out 0s
+
+
+    &:hover, &:focus
+        color: #333131
+        transform: translateY(0)
+
+
+    &:hover::before, &:focus::before
+        opacity: 1
+
+
+    &::after
+        content: ''
+        width: 30px
+        height: 30px
+        border-radius: 100%
+        border: 4px solid #ff0000
+        position: absolute
+        z-index: -1
+        top: 50%
+        left: 50%
+        transform: translate(-50%, -50%)
+        animation: ring 1.5s infinite
+
+
+    &:hover::after, &:focus::after
+        animation: none
+        display: none
+
+
+#additional-buttons-container
+    position: fixed
+    bottom: 40px
+    right: 140px
+    display: flex
+    gap: 15px
+    z-index: 2
+
+
+.musicBtn
+    width: 70px
+    height: 70px
+    background: linear-gradient(90deg, rgb(232, 67, 67) 0%, rgb(217, 28, 28) 100%)
+    color: white
+    border: none
+    cursor: pointer
+    display: flex
+    justify-content: center
+    align-items: center
+    border-radius: 100px
+
+
+.musicBtn img
+    width: 28px
+
+.fixed-btn img
+    width: 28px
+
+@keyframes ring
+    0%
+        width: 30px
+        height: 30px
+        opacity: 1
+
+    100%
+        width: 130px
+        height: 130px
+        opacity: 0
+
+@keyframes slideIn
+    0%
+        opacity: 0
+        transform: translateX(50px)
+
+    100%
+        opacity: 1
+        transform: translateX(0)
+
+@keyframes slideOut
+    0%
+        opacity: 1
+        transform: translateX(0)
+
+    100%
+        opacity: 0
+        transform: translateX(50px)
+
+.musicBtn
+    opacity: 0
+    animation: slideIn 0.3s ease forwards
+
+
+.musicBtn.fadeOut
+    animation-name: slideOut
+
+//SCROLLBAR
+
+::-webkit-scrollbar
+    width: 10px
+
+::-webkit-scrollbar-track
+    background: #ffffff
+
+::-webkit-scrollbar-thumb
+    background: #ff0000
+    border-radius: 5px
+    border: 2px solid #ffffff
+
+::-webkit-scrollbar-thumb:hover
+    background: #ab0000
